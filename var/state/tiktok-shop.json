@@ -5,8 +5,8 @@
             "url": "https://partner.tiktokshop.com/api/v1/document/tree?workspace_id=3&aid=359713&locale=ja-JP",
             "etag": null,
             "lastModified": null,
-            "contentHash": "fea93d33206c4ae721277f3e3f661eeb1d27078f5df151dc1a8270b5e7913fd7",
-            "lastSeenAt": "2026-12-02T21:01:37+00:00"
+            "contentHash": "8af573be34e3d97e7b891b815c212e0b09ceafab55dd18f10f95371967b33e8e",
+            "lastSeenAt": "2026-12-04T00:39:59+00:00"
         }
     ],
     "items": [
@@ -1901,6 +1901,17 @@
             "link": "https://partner.tiktokshop.com/docv2/page/xa5xbxpy",
             "keywords": [
                 "New"
+            ]
+        },
+        {
+            "document_path": "gw4nagt5",
+            "title": "Analytics API Changelog | Product Performance and Creator Open IDs",
+            "description": "This release adds **five product analytics endpoints** and upgrades the **product and SKU performance lists** to version `202611`. Together, these seven endpoints support the new product analytics page. Two existing endpoints now return creator Open IDs. If your app uses either list, review its filters, sort values, and response fields. If you use creator IDs to join records, review your join keys. # Planned API retirements on January 31, 2027 With the rollout of the new analytics pages, TikTok ...",
+            "contentHash": "dcd9970c1d1c151df82fb3ac4e1ab7a86dd78fb74ef64d3b8c6ca8221b745ac5",
+            "pubDate": "2026-12-03T10:59:09+00:00",
+            "link": "https://partner.tiktokshop.com/docv2/page/gw4nagt5",
+            "keywords": [
+                "Update"
             ]
         }
     ]
