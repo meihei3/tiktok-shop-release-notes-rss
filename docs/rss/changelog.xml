@@ -5,7 +5,16 @@
         <link>https://partner.tiktokshop.com/docv2</link>
         <description>Official updates for TikTok Shop developer docs</description>
         <language>ja</language>
-        <lastBuildDate>Wed, 02 Dec 2026 21:01:37 +0000</lastBuildDate>
+        <lastBuildDate>Fri, 04 Dec 2026 00:39:59 +0000</lastBuildDate>
+        <item>
+            <title>Analytics API Changelog | Product Performance and Creator Open IDs</title>
+            <link>https://partner.tiktokshop.com/docv2/page/gw4nagt5</link>
+            <description><![CDATA[This release adds **five product analytics endpoints** and upgrades the **product and SKU performance lists** to version `202611`. Together, these seven endpoints support the new product analytics page. Two existing endpoints now return creator Open IDs. If your app uses either list, review its filters, sort values, and response fields. If you use creator IDs to join records, review your join keys. # Planned API retirements on January 31, 2027 With the rollout of the new analytics pages, TikTok ...]]></description>
+            <category>Update</category>
+            <guid isPermaLink="false">gw4nagt5#dcd9970c</guid>
+            <pubDate>Thu, 03 Dec 2026 10:59:09 +0000</pubDate>
+            <content:encoded><![CDATA[This release adds **five product analytics endpoints** and upgrades the **product and SKU performance lists** to version `202611`. Together, these seven endpoints support the new product analytics page. Two existing endpoints now return creator Open IDs. If your app uses either list, review its filters, sort values, and response fields. If you use creator IDs to join records, review your join keys. # Planned API retirements on January 31, 2027 With the rollout of the new analytics pages, TikTok ...]]></content:encoded>
+        </item>
         <item>
             <title>Finance  API Updates: New smart_shipping_fee_amount Field in Transaction APIs</title>
             <link>https://partner.tiktokshop.com/docv2/page/s45a9vza</link>
@@ -267,15 +276,6 @@
             <guid isPermaLink="false">7oobdgft#ad900b64</guid>
             <pubDate>Thu, 08 Oct 2026 14:47:58 +0000</pubDate>
             <content:encoded><![CDATA[# What is changing? TikTok Shop periodically reviews the couriers approved for the **Shipped by Seller (3PL)** fulfillment method. Effective **October 14, 2026**, the couriers listed below will be removed from the approved courier list for **domestic EU orders**. This change applies to **local-to-local (L2L) sellers only**. | EU (L2L ONLY) | Provider name | Provider ID | | --- | --- | --- | | ES | SEUR | 7038836933132289793 | | ES | Ontime | 7447770919805650695 | | ES | Sending | 703880861003337...]]></content:encoded>
-        </item>
-        <item>
-            <title>Analytics API Changelog: Enhanced Shop, Video, and LIVE Analytics</title>
-            <link>https://partner.tiktokshop.com/docv2/page/6az7iwe9</link>
-            <description><![CDATA[**Release date: 2026-09-28 | Availability: Public by default | API documentation: Publicly visible** This update expands Analytics API coverage for shop sales and channel attribution, video sales and engagement, and LIVE sales and viewing performance. New attributed GMV, traffic conversion, and LIVE auction metrics help developers analyze shop and content performance in greater detail. **Video details API migration:** The new `Get Shop Videos Performance Details` replaces `Get Shop Video Perform...]]></description>
-            <category>Updated</category>
-            <guid isPermaLink="false">6az7iwe9#1f5ac6ff</guid>
-            <pubDate>Mon, 28 Sep 2026 09:05:21 +0000</pubDate>
-            <content:encoded><![CDATA[**Release date: 2026-09-28 | Availability: Public by default | API documentation: Publicly visible** This update expands Analytics API coverage for shop sales and channel attribution, video sales and engagement, and LIVE sales and viewing performance. New attributed GMV, traffic conversion, and LIVE auction metrics help developers analyze shop and content performance in greater detail. **Video details API migration:** The new `Get Shop Videos Performance Details` replaces `Get Shop Video Perform...]]></content:encoded>
         </item>
     </channel>
 </rss>
