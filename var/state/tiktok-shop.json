@@ -5,8 +5,8 @@
             "url": "https://partner.tiktokshop.com/api/v1/document/tree?workspace_id=3&aid=359713&locale=ja-JP",
             "etag": null,
             "lastModified": null,
-            "contentHash": "8af573be34e3d97e7b891b815c212e0b09ceafab55dd18f10f95371967b33e8e",
-            "lastSeenAt": "2026-12-04T00:39:59+00:00"
+            "contentHash": "594ef3d39c45245c506f07af87202b15ed93ea6cba9a3d6abf5fba6a69dbc7fb",
+            "lastSeenAt": "2026-12-05T07:01:48+00:00"
         }
     ],
     "items": [
@@ -1912,6 +1912,17 @@
             "link": "https://partner.tiktokshop.com/docv2/page/gw4nagt5",
             "keywords": [
                 "Update"
+            ]
+        },
+        {
+            "document_path": "m8rmm86k",
+            "title": "API Changelog｜Shop Performance Score & Product Score",
+            "description": "**Five shop-level SPS endpoints move to** **`202611`, and four product scoring endpoints debut in `202611`.** The standalone Get SPS Benefits endpoint has one public version, `202610`. Existing SPS integrations should update timestamp parsing, metric selection, and diagnostic table rendering. ## Five shop-level SPS upgrades These five endpoints apply to US shops. The v7 rules below refer to the shop’s scoring model. `202611` is the API version. Earlier scoring models may still return historical ...",
+            "contentHash": "ad11fec16bf130af5b5025ac76da4f9fbe53b9f50f63376a94f8a4d241ef623d",
+            "pubDate": "2026-12-04T10:34:18+00:00",
+            "link": "https://partner.tiktokshop.com/docv2/page/m8rmm86k",
+            "keywords": [
+                "New"
             ]
         }
     ]

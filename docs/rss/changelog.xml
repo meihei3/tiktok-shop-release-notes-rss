@@ -5,7 +5,16 @@
         <link>https://partner.tiktokshop.com/docv2</link>
         <description>Official updates for TikTok Shop developer docs</description>
         <language>ja</language>
-        <lastBuildDate>Fri, 04 Dec 2026 00:39:59 +0000</lastBuildDate>
+        <lastBuildDate>Sat, 05 Dec 2026 07:01:48 +0000</lastBuildDate>
+        <item>
+            <title>API Changelog｜Shop Performance Score &amp;amp; Product Score</title>
+            <link>https://partner.tiktokshop.com/docv2/page/m8rmm86k</link>
+            <description><![CDATA[**Five shop-level SPS endpoints move to** **`202611`, and four product scoring endpoints debut in `202611`.** The standalone Get SPS Benefits endpoint has one public version, `202610`. Existing SPS integrations should update timestamp parsing, metric selection, and diagnostic table rendering. ## Five shop-level SPS upgrades These five endpoints apply to US shops. The v7 rules below refer to the shop’s scoring model. `202611` is the API version. Earlier scoring models may still return historical ...]]></description>
+            <category>New</category>
+            <guid isPermaLink="false">m8rmm86k#ad11fec1</guid>
+            <pubDate>Fri, 04 Dec 2026 10:34:18 +0000</pubDate>
+            <content:encoded><![CDATA[**Five shop-level SPS endpoints move to** **`202611`, and four product scoring endpoints debut in `202611`.** The standalone Get SPS Benefits endpoint has one public version, `202610`. Existing SPS integrations should update timestamp parsing, metric selection, and diagnostic table rendering. ## Five shop-level SPS upgrades These five endpoints apply to US shops. The v7 rules below refer to the shop’s scoring model. `202611` is the API version. Earlier scoring models may still return historical ...]]></content:encoded>
+        </item>
         <item>
             <title>Analytics API Changelog | Product Performance and Creator Open IDs</title>
             <link>https://partner.tiktokshop.com/docv2/page/gw4nagt5</link>
@@ -267,15 +276,6 @@
             <guid isPermaLink="false">pgd9hfyy#012565bc</guid>
             <pubDate>Fri, 09 Oct 2026 03:19:11 +0000</pubDate>
             <content:encoded><![CDATA[**Developer Notice**: TikTok Shop will control access to unmasked buyer personal information based on the app category; apps without unmasked-data access will receive masked values, so please review your app category and data-processing logic in advance. ## 1. What Is Changing Starting from October 12, To reduce unnecessary exposure of buyer personal information, TikTok Shop will determine whether relevant APIs return unmasked or masked buyer information based on the shop market and App Category...]]></content:encoded>
-        </item>
-        <item>
-            <title>For EU Markets: Removal of approved couriers for Shipped by Seller (3PL) domestic orders</title>
-            <link>https://partner.tiktokshop.com/docv2/page/7oobdgft</link>
-            <description><![CDATA[# What is changing? TikTok Shop periodically reviews the couriers approved for the **Shipped by Seller (3PL)** fulfillment method. Effective **October 14, 2026**, the couriers listed below will be removed from the approved courier list for **domestic EU orders**. This change applies to **local-to-local (L2L) sellers only**. | EU (L2L ONLY) | Provider name | Provider ID | | --- | --- | --- | | ES | SEUR | 7038836933132289793 | | ES | Ontime | 7447770919805650695 | | ES | Sending | 703880861003337...]]></description>
-            <category></category>
-            <guid isPermaLink="false">7oobdgft#ad900b64</guid>
-            <pubDate>Thu, 08 Oct 2026 14:47:58 +0000</pubDate>
-            <content:encoded><![CDATA[# What is changing? TikTok Shop periodically reviews the couriers approved for the **Shipped by Seller (3PL)** fulfillment method. Effective **October 14, 2026**, the couriers listed below will be removed from the approved courier list for **domestic EU orders**. This change applies to **local-to-local (L2L) sellers only**. | EU (L2L ONLY) | Provider name | Provider ID | | --- | --- | --- | | ES | SEUR | 7038836933132289793 | | ES | Ontime | 7447770919805650695 | | ES | Sending | 703880861003337...]]></content:encoded>
         </item>
     </channel>
 </rss>
