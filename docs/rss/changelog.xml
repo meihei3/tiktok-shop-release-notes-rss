@@ -5,7 +5,34 @@
         <link>https://partner.tiktokshop.com/docv2</link>
         <description>Official updates for TikTok Shop developer docs</description>
         <language>ja</language>
-        <lastBuildDate>Sun, 13 Dec 2026 12:47:57 +0000</lastBuildDate>
+        <lastBuildDate>Mon, 14 Dec 2026 13:27:27 +0000</lastBuildDate>
+        <item>
+            <title>For All Market：Affiliate API Sample Capability Update - Refundable Sample Launch and Free Sample API Enhancements</title>
+            <link>https://partner.tiktokshop.com/docv2/page/srdle42v</link>
+            <description><![CDATA[# 1. Release Overview | Item | Details | | --- | --- | | **Product domain** | TikTok Shop API — Affiliate (open platform) / Collaboration Sample | | **Release themes** | (1) New refundable sample APIs; (2) Optimization of existing free sample APIs | | **Change classification** | All **non-breaking** (new APIs, new optional request parameters, new response fields, new/extended webhook events). No field removal, no newly required parameters, no sunset version. | | **Availability regions** | Global...]]></description>
+            <category>Updated</category>
+            <guid isPermaLink="false">srdle42v#a990cad8</guid>
+            <pubDate>Mon, 14 Dec 2026 12:53:58 +0000</pubDate>
+            <content:encoded><![CDATA[# 1. Release Overview | Item | Details | | --- | --- | | **Product domain** | TikTok Shop API — Affiliate (open platform) / Collaboration Sample | | **Release themes** | (1) New refundable sample APIs; (2) Optimization of existing free sample APIs | | **Change classification** | All **non-breaking** (new APIs, new optional request parameters, new response fields, new/extended webhook events). No field removal, no newly required parameters, no sunset version. | | **Availability regions** | Global...]]></content:encoded>
+        </item>
+        <item>
+            <title>Build and debug TikTok Shop integrations with TTS Open Toolkit</title>
+            <link>https://partner.tiktokshop.com/docv2/page/p8vdf9g6</link>
+            <description><![CDATA[TikTok Shop shows an order as shipped, but your ERP still says it’s awaiting shipment. Where do you look first? If your ERP polls for orders, use the request ID to look up the API call. If it relies on webhooks, check whether the notification reached your server and which status code it returned. You can now do both from your terminal. **TTS Open Toolkit v0.2.0-rc.0 is ready to try.** This release candidate pairs a command-line tool with **20 Skills** for AI coding assistants. Run commands yours...]]></description>
+            <category>New</category>
+            <guid isPermaLink="false">p8vdf9g6#7599e8c5</guid>
+            <pubDate>Mon, 14 Dec 2026 06:28:25 +0000</pubDate>
+            <content:encoded><![CDATA[TikTok Shop shows an order as shipped, but your ERP still says it’s awaiting shipment. Where do you look first? If your ERP polls for orders, use the request ID to look up the API call. If it relies on webhooks, check whether the notification reached your server and which status code it returned. You can now do both from your terminal. **TTS Open Toolkit v0.2.0-rc.0 is ready to try.** This release candidate pairs a command-line tool with **20 Skills** for AI coding assistants. Run commands yours...]]></content:encoded>
+        </item>
+        <item>
+            <title>Analytics API Changelog | Promotions, Shop Rankings, Subscriptions, and Shop Tab</title>
+            <link>https://partner.tiktokshop.com/docv2/page/eh2vs5qx</link>
+            <description><![CDATA[**API version** `202611` TikTok Shop added 13 read-only Analytics endpoints for authorized shops. Developers can use them to measure campaigns and promotions, track category rankings, and analyze subscription, Shop Tab, and shop page performance. # Promotions and shop rankings | API | What you can query | | --- | --- | | [Get Annual Campaign List](https://partner.tiktokshop.com/docv2/page/get-annual-campaign-list-202611) | List annual campaigns for the authorized shop. | | [Get Annual Campaign S...]]></description>
+            <category>New</category>
+            <guid isPermaLink="false">eh2vs5qx#f002d446</guid>
+            <pubDate>Mon, 14 Dec 2026 02:42:30 +0000</pubDate>
+            <content:encoded><![CDATA[**API version** `202611` TikTok Shop added 13 read-only Analytics endpoints for authorized shops. Developers can use them to measure campaigns and promotions, track category rankings, and analyze subscription, Shop Tab, and shop page performance. # Promotions and shop rankings | API | What you can query | | --- | --- | | [Get Annual Campaign List](https://partner.tiktokshop.com/docv2/page/get-annual-campaign-list-202611) | List annual campaigns for the authorized shop. | | [Get Annual Campaign S...]]></content:encoded>
+        </item>
         <item>
             <title>API Changelog｜Shop Performance Score &amp;amp; Product Score</title>
             <link>https://partner.tiktokshop.com/docv2/page/m8rmm86k</link>
@@ -249,33 +276,6 @@
             <guid isPermaLink="false">vh1mgiuw#1673a9ed</guid>
             <pubDate>Mon, 19 Oct 2026 09:56:11 +0000</pubDate>
             <content:encoded><![CDATA[# Change Summary From 15 October 2026, this update adds two new response fields to the Order Open API, covering both **getorderlist** and **getorderdetail**. The fields expose fast fulfillment SLA timestamps for shipping and collection actions, so sellers and partners can identify the required SLA time directly from order data. | Field | Data type | Description | | --- | --- | --- | | `fast_rts_sla_time` | int | Indicates the fast fulfillment SLA for shipping action. The value is a Unix timestam...]]></content:encoded>
-        </item>
-        <item>
-            <title>2026 September TikTok Shop API Updates Summary </title>
-            <link>https://partner.tiktokshop.com/docv2/page/5daswqdc</link>
-            <description><![CDATA[## Summary Below is a summary of TikTok Shop Open API updates for **September 2026**. Three of these updates are **Breaking Changes**: the removal of two buyer-fault cancellation reasons from the Cancel Order API, the Shipping Template widget sunset (both effective **October 31**), and the retirement of the single-video Analytics details API (no later than **December 28**). New category attribute and compliance requirements also take effect in the UK, EU, US, and Malaysia **from late September**...]]></description>
-            <category></category>
-            <guid isPermaLink="false">5daswqdc#858ce394</guid>
-            <pubDate>Sun, 18 Oct 2026 05:03:16 +0000</pubDate>
-            <content:encoded><![CDATA[## Summary Below is a summary of TikTok Shop Open API updates for **September 2026**. Three of these updates are **Breaking Changes**: the removal of two buyer-fault cancellation reasons from the Cancel Order API, the Shipping Template widget sunset (both effective **October 31**), and the retirement of the single-video Analytics details API (no later than **December 28**). New category attribute and compliance requirements also take effect in the UK, EU, US, and Malaysia **from late September**...]]></content:encoded>
-        </item>
-        <item>
-            <title>For All Market：Creator Outreach Quota Rule Adjustment</title>
-            <link>https://partner.tiktokshop.com/docv2/page/vzfn7sdc</link>
-            <description><![CDATA[## 1. Background Targeted Collaboration is being upgraded so that invitation capacity follows **fit** rather than volume. Today a seller has one flat weekly outreach budget that can be spent on any creator. After the upgrade, capacity is allocated by **seller tier × creator level**, and sellers whose invitations actually convert into posts earn bonus capacity for higher-level creators. ### 1.1 Old model vs new model | Dimension | Before | After (from Oct 15, 2026; subject to actual effective dat...]]></description>
-            <category>New</category>
-            <guid isPermaLink="false">vzfn7sdc#8a59ce87</guid>
-            <pubDate>Fri, 09 Oct 2026 05:45:46 +0000</pubDate>
-            <content:encoded><![CDATA[## 1. Background Targeted Collaboration is being upgraded so that invitation capacity follows **fit** rather than volume. Today a seller has one flat weekly outreach budget that can be spent on any creator. After the upgrade, capacity is allocated by **seller tier × creator level**, and sellers whose invitations actually convert into posts earn bonus capacity for higher-level creators. ### 1.1 Old model vs new model | Dimension | Before | After (from Oct 15, 2026; subject to actual effective dat...]]></content:encoded>
-        </item>
-        <item>
-            <title>Buyer Personal Information Masking</title>
-            <link>https://partner.tiktokshop.com/docv2/page/pgd9hfyy</link>
-            <description><![CDATA[**Developer Notice**: TikTok Shop will control access to unmasked buyer personal information based on the app category; apps without unmasked-data access will receive masked values, so please review your app category and data-processing logic in advance. ## 1. What Is Changing Starting from October 12, To reduce unnecessary exposure of buyer personal information, TikTok Shop will determine whether relevant APIs return unmasked or masked buyer information based on the shop market and App Category...]]></description>
-            <category></category>
-            <guid isPermaLink="false">pgd9hfyy#012565bc</guid>
-            <pubDate>Fri, 09 Oct 2026 03:19:11 +0000</pubDate>
-            <content:encoded><![CDATA[**Developer Notice**: TikTok Shop will control access to unmasked buyer personal information based on the app category; apps without unmasked-data access will receive masked values, so please review your app category and data-processing logic in advance. ## 1. What Is Changing Starting from October 12, To reduce unnecessary exposure of buyer personal information, TikTok Shop will determine whether relevant APIs return unmasked or masked buyer information based on the shop market and App Category...]]></content:encoded>
         </item>
     </channel>
 </rss>

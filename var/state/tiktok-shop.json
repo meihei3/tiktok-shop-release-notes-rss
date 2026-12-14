@@ -5,8 +5,8 @@
             "url": "https://partner.tiktokshop.com/api/v1/document/tree?workspace_id=3&aid=359713&locale=ja-JP",
             "etag": null,
             "lastModified": null,
-            "contentHash": "c612626579aed0a3b52d517534b9db469107b4fbf7d64e408b966b86c716f9eb",
-            "lastSeenAt": "2026-12-13T12:47:57+00:00"
+            "contentHash": "fc5e94ee376d8f368cf87c59abd0a1e493230f4f343bad1789e0cd32addbe63d",
+            "lastSeenAt": "2026-12-14T13:27:27+00:00"
         }
     ],
     "items": [
@@ -1921,6 +1921,39 @@
             "contentHash": "ad11fec16bf130af5b5025ac76da4f9fbe53b9f50f63376a94f8a4d241ef623d",
             "pubDate": "2026-12-04T10:34:18+00:00",
             "link": "https://partner.tiktokshop.com/docv2/page/m8rmm86k",
+            "keywords": [
+                "New"
+            ]
+        },
+        {
+            "document_path": "srdle42v",
+            "title": "For All Market：Affiliate API Sample Capability Update - Refundable Sample Launch and Free Sample API Enhancements",
+            "description": "# 1. Release Overview | Item | Details | | --- | --- | | **Product domain** | TikTok Shop API — Affiliate (open platform) / Collaboration Sample | | **Release themes** | (1) New refundable sample APIs; (2) Optimization of existing free sample APIs | | **Change classification** | All **non-breaking** (new APIs, new optional request parameters, new response fields, new/extended webhook events). No field removal, no newly required parameters, no sunset version. | | **Availability regions** | Global...",
+            "contentHash": "a990cad806d3844f74ba040cc8655765d8632fc7e2186bb914f7e0e267a65f23",
+            "pubDate": "2026-12-14T12:53:58+00:00",
+            "link": "https://partner.tiktokshop.com/docv2/page/srdle42v",
+            "keywords": [
+                "Updated"
+            ]
+        },
+        {
+            "document_path": "p8vdf9g6",
+            "title": "Build and debug TikTok Shop integrations with TTS Open Toolkit",
+            "description": "TikTok Shop shows an order as shipped, but your ERP still says it’s awaiting shipment. Where do you look first? If your ERP polls for orders, use the request ID to look up the API call. If it relies on webhooks, check whether the notification reached your server and which status code it returned. You can now do both from your terminal. **TTS Open Toolkit v0.2.0-rc.0 is ready to try.** This release candidate pairs a command-line tool with **20 Skills** for AI coding assistants. Run commands yours...",
+            "contentHash": "7599e8c561058a04a2a603e9ced0a4165cc8f7a12446af1b5562f980cb28a488",
+            "pubDate": "2026-12-14T06:28:25+00:00",
+            "link": "https://partner.tiktokshop.com/docv2/page/p8vdf9g6",
+            "keywords": [
+                "New"
+            ]
+        },
+        {
+            "document_path": "eh2vs5qx",
+            "title": "Analytics API Changelog | Promotions, Shop Rankings, Subscriptions, and Shop Tab",
+            "description": "**API version** `202611` TikTok Shop added 13 read-only Analytics endpoints for authorized shops. Developers can use them to measure campaigns and promotions, track category rankings, and analyze subscription, Shop Tab, and shop page performance. # Promotions and shop rankings | API | What you can query | | --- | --- | | [Get Annual Campaign List](https://partner.tiktokshop.com/docv2/page/get-annual-campaign-list-202611) | List annual campaigns for the authorized shop. | | [Get Annual Campaign S...",
+            "contentHash": "f002d446dd1a1ddb8b648e3313f36478b7a5f377c3737c567ce31786df6ea970",
+            "pubDate": "2026-12-14T02:42:30+00:00",
+            "link": "https://partner.tiktokshop.com/docv2/page/eh2vs5qx",
             "keywords": [
                 "New"
             ]
