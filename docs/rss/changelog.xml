@@ -5,24 +5,60 @@
         <link>https://partner.tiktokshop.com/docv2</link>
         <description>Official updates for TikTok Shop developer docs</description>
         <language>ja</language>
-        <lastBuildDate>Mon, 14 Dec 2026 13:27:27 +0000</lastBuildDate>
+        <lastBuildDate>Tue, 15 Dec 2026 19:08:56 +0000</lastBuildDate>
         <item>
-            <title>For All Market：Affiliate API Sample Capability Update - Refundable Sample Launch and Free Sample API Enhancements</title>
-            <link>https://partner.tiktokshop.com/docv2/page/srdle42v</link>
-            <description><![CDATA[# 1. Release Overview | Item | Details | | --- | --- | | **Product domain** | TikTok Shop API — Affiliate (open platform) / Collaboration Sample | | **Release themes** | (1) New refundable sample APIs; (2) Optimization of existing free sample APIs | | **Change classification** | All **non-breaking** (new APIs, new optional request parameters, new response fields, new/extended webhook events). No field removal, no newly required parameters, no sunset version. | | **Availability regions** | Global...]]></description>
+            <title>Introducing Shoppable Carousel APIs for Managing Shop Images and Photo Sets</title>
+            <link>https://partner.tiktokshop.com/docv2/page/4pna1nth</link>
+            <description><![CDATA[# Overview TikTok Shop has introduced six **Shoppable Carousel APIs** in Seller API version `v202611`. Authorized apps can help sellers add product photos to their auto-post asset library, track review progress, and remove outdated images or photo sets. Starting **December 2, 2026**, apps can use the dedicated **Shoppable Carousel** scope for all six endpoints. Apps already authorized with **Product Optimization** can continue using that scope. The update requires no changes to endpoint paths, H...]]></description>
+            <category>New</category>
+            <guid isPermaLink="false">4pna1nth#6034cbd3</guid>
+            <pubDate>Tue, 15 Dec 2026 12:34:12 +0000</pubDate>
+            <content:encoded><![CDATA[# Overview TikTok Shop has introduced six **Shoppable Carousel APIs** in Seller API version `v202611`. Authorized apps can help sellers add product photos to their auto-post asset library, track review progress, and remove outdated images or photo sets. Starting **December 2, 2026**, apps can use the dedicated **Shoppable Carousel** scope for all six endpoints. Apps already authorized with **Product Optimization** can continue using that scope. The update requires no changes to endpoint paths, H...]]></content:encoded>
+        </item>
+        <item>
+            <title>Introducing Product Property Recommendations and Post-view Search APIs</title>
+            <link>https://partner.tiktokshop.com/docv2/page/eojittt2</link>
+            <description><![CDATA[# Overview TikTok Shop has introduced 11 Product APIs for authorized third-party apps and seller-built apps. Listing tools can now suggest property values as sellers enter product details or upload a photo. Apps serving **US shops** can also show how video views lead to searches and sales, then help sellers manage keywords, product associations, and comments for individual videos. You can adopt either workflow independently. Existing integrations can keep their current endpoint URLs. If your app...]]></description>
             <category>Updated</category>
-            <guid isPermaLink="false">srdle42v#a990cad8</guid>
+            <guid isPermaLink="false">eojittt2#c620c0c5</guid>
+            <pubDate>Tue, 15 Dec 2026 12:03:28 +0000</pubDate>
+            <content:encoded><![CDATA[# Overview TikTok Shop has introduced 11 Product APIs for authorized third-party apps and seller-built apps. Listing tools can now suggest property values as sellers enter product details or upload a photo. Apps serving **US shops** can also show how video views lead to searches and sales, then help sellers manage keywords, product associations, and comments for individual videos. You can adopt either workflow independently. Existing integrations can keep their current endpoint URLs. If your app...]]></content:encoded>
+        </item>
+        <item>
+            <title>For US Market: Introducing Shipping Evidence APIs</title>
+            <link>https://partner.tiktokshop.com/docv2/page/1z9muml4</link>
+            <description><![CDATA[**Effective date:** December 14, 2026 # Overview Starting **December 14, 2026**, TikTok Shop will launch the **Shipping Evidence APIs** (API version `v202612`) for the US market. These new APIs allow authorized third-party apps (such as packing, warehouse management, OMS, and ERP systems) and seller-built apps to upload packing photos and videos, link shipping evidence to eligible orders and packages, replace submitted evidence, and retrieve automated quality validation results. This release is ...]]></description>
+            <category>New</category>
+            <guid isPermaLink="false">1z9muml4#58e728e6</guid>
+            <pubDate>Tue, 15 Dec 2026 06:43:15 +0000</pubDate>
+            <content:encoded><![CDATA[**Effective date:** December 14, 2026 # Overview Starting **December 14, 2026**, TikTok Shop will launch the **Shipping Evidence APIs** (API version `v202612`) for the US market. These new APIs allow authorized third-party apps (such as packing, warehouse management, OMS, and ERP systems) and seller-built apps to upload packing photos and videos, link shipping evidence to eligible orders and packages, replace submitted evidence, and retrieve automated quality validation results. This release is ...]]></content:encoded>
+        </item>
+        <item>
+            <title>Finance  API Updates: Three new cost and adjustment fields in the Finance API</title>
+            <link>https://partner.tiktokshop.com/docv2/page/m18evidq</link>
+            <description><![CDATA[You can now show fuel surcharges, insurance claim adjustments, and AI Business Autopilot marketing costs separately in order and statement reports. Sellers can also check insurance claim adjustments and marketing costs before settlement to spot discrepancies early. ## 1、What’s changing This update adds response fields only. API versions and request parameters remain unchanged. All new monetary values are returned as `string` values. * **Fuel surcharge (where applicable)** — Available for orders ...]]></description>
+            <category>Updated</category>
+            <guid isPermaLink="false">m18evidq#d7b9d0fc</guid>
+            <pubDate>Mon, 14 Dec 2026 13:38:24 +0000</pubDate>
+            <content:encoded><![CDATA[You can now show fuel surcharges, insurance claim adjustments, and AI Business Autopilot marketing costs separately in order and statement reports. Sellers can also check insurance claim adjustments and marketing costs before settlement to spot discrepancies early. ## 1、What’s changing This update adds response fields only. API versions and request parameters remain unchanged. All new monetary values are returned as `string` values. * **Fuel surcharge (where applicable)** — Available for orders ...]]></content:encoded>
+        </item>
+        <item>
+            <title>For All Market：Affiliate API Sample Capability Update - Refundable Sample Launch</title>
+            <link>https://partner.tiktokshop.com/docv2/page/srdle42v</link>
+            <description><![CDATA[# 1. Release Overview | Item | Details | | --- | --- | | **Product domain** | TikTok Shop API — Affiliate Collaboration Sample | | **Release themes** | (1) New refundable sample APIs; (2) Optimization of existing free sample APIs | | **Change classification** | All **non-breaking** (new APIs, new optional request parameters, new response fields, new/extended webhook events). No field removal, no newly required parameters, no sunset version. | | **Availability regions** | Global | | **Release sta...]]></description>
+            <category>Updated</category>
+            <guid isPermaLink="false">srdle42v#da8ad92c</guid>
             <pubDate>Mon, 14 Dec 2026 12:53:58 +0000</pubDate>
-            <content:encoded><![CDATA[# 1. Release Overview | Item | Details | | --- | --- | | **Product domain** | TikTok Shop API — Affiliate (open platform) / Collaboration Sample | | **Release themes** | (1) New refundable sample APIs; (2) Optimization of existing free sample APIs | | **Change classification** | All **non-breaking** (new APIs, new optional request parameters, new response fields, new/extended webhook events). No field removal, no newly required parameters, no sunset version. | | **Availability regions** | Global...]]></content:encoded>
+            <content:encoded><![CDATA[# 1. Release Overview | Item | Details | | --- | --- | | **Product domain** | TikTok Shop API — Affiliate Collaboration Sample | | **Release themes** | (1) New refundable sample APIs; (2) Optimization of existing free sample APIs | | **Change classification** | All **non-breaking** (new APIs, new optional request parameters, new response fields, new/extended webhook events). No field removal, no newly required parameters, no sunset version. | | **Availability regions** | Global | | **Release sta...]]></content:encoded>
         </item>
         <item>
             <title>Build and debug TikTok Shop integrations with TTS Open Toolkit</title>
             <link>https://partner.tiktokshop.com/docv2/page/p8vdf9g6</link>
-            <description><![CDATA[TikTok Shop shows an order as shipped, but your ERP still says it’s awaiting shipment. Where do you look first? If your ERP polls for orders, use the request ID to look up the API call. If it relies on webhooks, check whether the notification reached your server and which status code it returned. You can now do both from your terminal. **TTS Open Toolkit v0.2.0-rc.0 is ready to try.** This release candidate pairs a command-line tool with **20 Skills** for AI coding assistants. Run commands yours...]]></description>
+            <description><![CDATA[TikTok Shop shows an order as shipped, but your ERP still says it’s awaiting shipment. Where do you look first? If your ERP polls for orders, use the request ID to look up the API call. If it relies on webhooks, check whether the notification reached your server and which status code it returned. You can now do both from your terminal. **TTS Open Toolkit v0.2.0 is ready to try.** This release candidate pairs a command-line tool with **20 Skills** for AI coding assistants. Run commands yourself o...]]></description>
             <category>New</category>
-            <guid isPermaLink="false">p8vdf9g6#7599e8c5</guid>
+            <guid isPermaLink="false">p8vdf9g6#14156507</guid>
             <pubDate>Mon, 14 Dec 2026 06:28:25 +0000</pubDate>
-            <content:encoded><![CDATA[TikTok Shop shows an order as shipped, but your ERP still says it’s awaiting shipment. Where do you look first? If your ERP polls for orders, use the request ID to look up the API call. If it relies on webhooks, check whether the notification reached your server and which status code it returned. You can now do both from your terminal. **TTS Open Toolkit v0.2.0-rc.0 is ready to try.** This release candidate pairs a command-line tool with **20 Skills** for AI coding assistants. Run commands yours...]]></content:encoded>
+            <content:encoded><![CDATA[TikTok Shop shows an order as shipped, but your ERP still says it’s awaiting shipment. Where do you look first? If your ERP polls for orders, use the request ID to look up the API call. If it relies on webhooks, check whether the notification reached your server and which status code it returned. You can now do both from your terminal. **TTS Open Toolkit v0.2.0 is ready to try.** This release candidate pairs a command-line tool with **20 Skills** for AI coding assistants. Run commands yourself o...]]></content:encoded>
         </item>
         <item>
             <title>Analytics API Changelog | Promotions, Shop Rankings, Subscriptions, and Shop Tab</title>
@@ -239,43 +275,6 @@
             <guid isPermaLink="false">gfhiex0q#8289ad35</guid>
             <pubDate>Thu, 22 Oct 2026 10:29:25 +0000</pubDate>
             <content:encoded><![CDATA[# What is changing? As of October 22, 2026, two response fields have been added to Order APIs to support LIVE Auction workflows. * `orders[].line_items[].room_id`: A string containing the LIVE session ID for the order line item. For line items not created from LIVE, this field returns an empty string. * `orders[].buyer_nickname`: A string containing the TikTok buyer nickname for identifying the buyer in LIVE workflows. The fields are included in these API specifications: | API | Version | Method...]]></content:encoded>
-        </item>
-        <item>
-            <title>For US, EU, UK, JP markets: New Order Tags in Order APIs</title>
-            <link>https://partner.tiktokshop.com/docv2/page/l0aungg9</link>
-            <description><![CDATA[# What is changing? TikTok Shop Seller Center and app already surfaces order tags that help sellers identify refundable samples, authentication-required orders, subscription orders, and auction orders. This update brings the corresponding order indicators into Open API responses so order-management and fulfillment integrations can interpret the same order context. Across the listed API versions, three boolean fields are added or extended in `orders[]`, while `AUCTION` is added to `orders[].order...]]></description>
-            <category>New</category>
-            <guid isPermaLink="false">l0aungg9#1689804d</guid>
-            <pubDate>Thu, 22 Oct 2026 10:21:45 +0000</pubDate>
-            <content:encoded><![CDATA[# What is changing? TikTok Shop Seller Center and app already surfaces order tags that help sellers identify refundable samples, authentication-required orders, subscription orders, and auction orders. This update brings the corresponding order indicators into Open API responses so order-management and fulfillment integrations can interpret the same order context. Across the listed API versions, three boolean fields are added or extended in `orders[]`, while `AUCTION` is added to `orders[].order...]]></content:encoded>
-        </item>
-        <item>
-            <title>【Important】Analytics API Changelog: Endpoint Retirements and Query Window Changes</title>
-            <link>https://partner.tiktokshop.com/docv2/page/8z0tllw9</link>
-            <description><![CDATA[TikTok Shop Open Platform will implement the following Analytics API changes on two effective dates. ISVs should review their integrations and complete the required updates before the applicable effective date. * **November 6, 2026:** Maximum query window changes for two endpoints. * **January 31, 2027:** Retirement of the single-video performance endpoint and older shop video list API versions. # 1. Single-video performance endpoint retirement **Effective date: January 31, 2027** The following ...]]></description>
-            <category>Action Required</category>
-            <category>Updated</category>
-            <guid isPermaLink="false">8z0tllw9#5c03d421</guid>
-            <pubDate>Wed, 21 Oct 2026 15:32:16 +0000</pubDate>
-            <content:encoded><![CDATA[TikTok Shop Open Platform will implement the following Analytics API changes on two effective dates. ISVs should review their integrations and complete the required updates before the applicable effective date. * **November 6, 2026:** Maximum query window changes for two endpoints. * **January 31, 2027:** Retirement of the single-video performance endpoint and older shop video list API versions. # 1. Single-video performance endpoint retirement **Effective date: January 31, 2027** The following ...]]></content:encoded>
-        </item>
-        <item>
-            <title>New API: Suggest Brands (202609) Is Now Available</title>
-            <link>https://partner.tiktokshop.com/docv2/page/xntktl90</link>
-            <description><![CDATA[The **Suggest Brands API** is now available on TikTok Shop Open Platform. ISVs can use product information to retrieve brand suggestions and incorporate them into their product listing workflows. **Availability:** Available now **API version:** 202609 **Endpoint:** `POST /product/202609/brands/suggest` # What's new * **Product-based brand suggestions:** Provide the required `product_title` to request suggested brands. You can also supply `category_id`, `description`, and `images` as optional inp...]]></description>
-            <category>New</category>
-            <guid isPermaLink="false">xntktl90#b53b1e3e</guid>
-            <pubDate>Wed, 21 Oct 2026 15:13:58 +0000</pubDate>
-            <content:encoded><![CDATA[The **Suggest Brands API** is now available on TikTok Shop Open Platform. ISVs can use product information to retrieve brand suggestions and incorporate them into their product listing workflows. **Availability:** Available now **API version:** 202609 **Endpoint:** `POST /product/202609/brands/suggest` # What's new * **Product-based brand suggestions:** Provide the required `product_title` to request suggested brands. You can also supply `category_id`, `description`, and `images` as optional inp...]]></content:encoded>
-        </item>
-        <item>
-            <title>For SEA L2L Market: Update on SLA fields for Order Fulfillment in Open API</title>
-            <link>https://partner.tiktokshop.com/docv2/page/vh1mgiuw</link>
-            <description><![CDATA[# Change Summary From 15 October 2026, this update adds two new response fields to the Order Open API, covering both **getorderlist** and **getorderdetail**. The fields expose fast fulfillment SLA timestamps for shipping and collection actions, so sellers and partners can identify the required SLA time directly from order data. | Field | Data type | Description | | --- | --- | --- | | `fast_rts_sla_time` | int | Indicates the fast fulfillment SLA for shipping action. The value is a Unix timestam...]]></description>
-            <category></category>
-            <guid isPermaLink="false">vh1mgiuw#1673a9ed</guid>
-            <pubDate>Mon, 19 Oct 2026 09:56:11 +0000</pubDate>
-            <content:encoded><![CDATA[# Change Summary From 15 October 2026, this update adds two new response fields to the Order Open API, covering both **getorderlist** and **getorderdetail**. The fields expose fast fulfillment SLA timestamps for shipping and collection actions, so sellers and partners can identify the required SLA time directly from order data. | Field | Data type | Description | | --- | --- | --- | | `fast_rts_sla_time` | int | Indicates the fast fulfillment SLA for shipping action. The value is a Unix timestam...]]></content:encoded>
         </item>
     </channel>
 </rss>
