@@ -5,8 +5,8 @@
             "url": "https://partner.tiktokshop.com/api/v1/document/tree?workspace_id=3&aid=359713&locale=ja-JP",
             "etag": null,
             "lastModified": null,
-            "contentHash": "3d193a11e692b37dcfaced4797592e6d236cca107c8b7fe000f985d3bb5636dc",
-            "lastSeenAt": "2026-12-18T04:49:36+00:00"
+            "contentHash": "355a48566cc853b115c8f186ce29f5871abe8e446f7a22fde21a2364e78aec85",
+            "lastSeenAt": "2026-12-19T04:41:04+00:00"
         }
     ],
     "items": [
@@ -2000,6 +2000,28 @@
             "link": "https://partner.tiktokshop.com/docv2/page/m18evidq",
             "keywords": [
                 "Updated"
+            ]
+        },
+        {
+            "document_path": "7pahq98o",
+            "title": "TikTok Shop Affiliate APIs | New Capabilities and Use Cases",
+            "description": "# **Summary** This TikTok Shop Affiliate API update covers four modules: **target collaborations, LIVE auctions, creator messaging, and free samples**. * Target collaborations: Adds product-based creator recommendations, collaboration status change notifications, and queries for short-video content and commission history. * LIVE auctions: Supports shop eligibility checks and expands the ability to create, filter, and maintain auction invitations, with configurable starting bids, SKU inventory, a...",
+            "contentHash": "a5006ffdcfe69b0dbaf474384172b2666c11fd4ee6d28155b9785d7a0cb8dac9",
+            "pubDate": "2026-12-18T09:59:55+00:00",
+            "link": "https://partner.tiktokshop.com/docv2/page/7pahq98o",
+            "keywords": [
+                "Updated"
+            ]
+        },
+        {
+            "document_path": "dib6rkov",
+            "title": "Introducing Search Rankings and Customer Needs APIs",
+            "description": "# Overview TikTok Shop is introducing nine read-only Analytics APIs in `v202611`. Apps can help sellers identify rising search terms, compare keyword trends, and discover which products shoppers are looking for. Adoption is optional. Existing integrations can continue without changes. # What is changing Developers can now combine search rankings with customer demand data. For example, an app can show a US seller which customer needs rank highest by search volume, then display the search terms an...",
+            "contentHash": "9ba0ebbc60c0bab026efb63a76b71825a2fc113e0252d5de3b04a064b17dc779",
+            "pubDate": "2026-12-18T05:40:06+00:00",
+            "link": "https://partner.tiktokshop.com/docv2/page/dib6rkov",
+            "keywords": [
+                "New"
             ]
         }
     ]
