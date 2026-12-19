@@ -5,7 +5,25 @@
         <link>https://partner.tiktokshop.com/docv2</link>
         <description>Official updates for TikTok Shop developer docs</description>
         <language>ja</language>
-        <lastBuildDate>Fri, 18 Dec 2026 04:49:36 +0000</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 04:41:04 +0000</lastBuildDate>
+        <item>
+            <title>TikTok Shop Affiliate APIs | New Capabilities and Use Cases</title>
+            <link>https://partner.tiktokshop.com/docv2/page/7pahq98o</link>
+            <description><![CDATA[# **Summary** This TikTok Shop Affiliate API update covers four modules: **target collaborations, LIVE auctions, creator messaging, and free samples**. * Target collaborations: Adds product-based creator recommendations, collaboration status change notifications, and queries for short-video content and commission history. * LIVE auctions: Supports shop eligibility checks and expands the ability to create, filter, and maintain auction invitations, with configurable starting bids, SKU inventory, a...]]></description>
+            <category>Updated</category>
+            <guid isPermaLink="false">7pahq98o#a5006ffd</guid>
+            <pubDate>Fri, 18 Dec 2026 09:59:55 +0000</pubDate>
+            <content:encoded><![CDATA[# **Summary** This TikTok Shop Affiliate API update covers four modules: **target collaborations, LIVE auctions, creator messaging, and free samples**. * Target collaborations: Adds product-based creator recommendations, collaboration status change notifications, and queries for short-video content and commission history. * LIVE auctions: Supports shop eligibility checks and expands the ability to create, filter, and maintain auction invitations, with configurable starting bids, SKU inventory, a...]]></content:encoded>
+        </item>
+        <item>
+            <title>Introducing Search Rankings and Customer Needs APIs</title>
+            <link>https://partner.tiktokshop.com/docv2/page/dib6rkov</link>
+            <description><![CDATA[# Overview TikTok Shop is introducing nine read-only Analytics APIs in `v202611`. Apps can help sellers identify rising search terms, compare keyword trends, and discover which products shoppers are looking for. Adoption is optional. Existing integrations can continue without changes. # What is changing Developers can now combine search rankings with customer demand data. For example, an app can show a US seller which customer needs rank highest by search volume, then display the search terms an...]]></description>
+            <category>New</category>
+            <guid isPermaLink="false">dib6rkov#9ba0ebbc</guid>
+            <pubDate>Fri, 18 Dec 2026 05:40:06 +0000</pubDate>
+            <content:encoded><![CDATA[# Overview TikTok Shop is introducing nine read-only Analytics APIs in `v202611`. Apps can help sellers identify rising search terms, compare keyword trends, and discover which products shoppers are looking for. Adoption is optional. Existing integrations can continue without changes. # What is changing Developers can now combine search rankings with customer demand data. For example, an app can show a US seller which customer needs rank highest by search volume, then display the search terms an...]]></content:encoded>
+        </item>
         <item>
             <title>Introducing Shoppable Carousel APIs for Managing Shop Images and Photo Sets</title>
             <link>https://partner.tiktokshop.com/docv2/page/4pna1nth</link>
@@ -257,24 +275,6 @@
             <guid isPermaLink="false">7fcazxi4#5de9deee</guid>
             <pubDate>Mon, 26 Oct 2026 08:20:47 +0000</pubDate>
             <content:encoded><![CDATA[# What is changing? Starting **29 October 2026**, a new Dual Listing policy will take effect for the Indonesia market. Products listed on TikTok Shop will automatically become available on Tokopedia. **For ISVs**, the distribution channel selection for "TikTok Shop-only" will be deprecated in the API. * **Automatic Dual Listing**: Products currently available only on TikTok Shop will automatically become available for purchase on Tokopedia, subject to platform rules. * **Channel Consolidation**:...]]></content:encoded>
-        </item>
-        <item>
-            <title>Finance  API Updates: New Fee, Tax, Trade-In, and SKU Data</title>
-            <link>https://partner.tiktokshop.com/docv2/page/62g4f932</link>
-            <description><![CDATA[## Summary This update adds new response fields to the Finance transaction APIs, introduces two new Trade-In account APIs for SEA, and adds SKU details to Search Seller Affiliate Orders. All changes are **backward compatible**. Existing integrations keep working without changes. We recommend adopting the new fields to give sellers a more accurate view of their fees, taxes, and settlements. | # | Update | Markets | What you get | | --- | --- | --- | --- | | 1 | 4 new fulfillment fee fields in Fin...]]></description>
-            <category>Updated</category>
-            <guid isPermaLink="false">62g4f932#1bd51b79</guid>
-            <pubDate>Fri, 23 Oct 2026 08:56:24 +0000</pubDate>
-            <content:encoded><![CDATA[## Summary This update adds new response fields to the Finance transaction APIs, introduces two new Trade-In account APIs for SEA, and adds SKU details to Search Seller Affiliate Orders. All changes are **backward compatible**. Existing integrations keep working without changes. We recommend adopting the new fields to give sellers a more accurate view of their fees, taxes, and settlements. | # | Update | Markets | What you get | | --- | --- | --- | --- | | 1 | 4 new fulfillment fee fields in Fin...]]></content:encoded>
-        </item>
-        <item>
-            <title>All Markets: Order APIs Add LIVE Session ID and Buyer Nickname Fields</title>
-            <link>https://partner.tiktokshop.com/docv2/page/gfhiex0q</link>
-            <description><![CDATA[# What is changing? As of October 22, 2026, two response fields have been added to Order APIs to support LIVE Auction workflows. * `orders[].line_items[].room_id`: A string containing the LIVE session ID for the order line item. For line items not created from LIVE, this field returns an empty string. * `orders[].buyer_nickname`: A string containing the TikTok buyer nickname for identifying the buyer in LIVE workflows. The fields are included in these API specifications: | API | Version | Method...]]></description>
-            <category>New</category>
-            <guid isPermaLink="false">gfhiex0q#8289ad35</guid>
-            <pubDate>Thu, 22 Oct 2026 10:29:25 +0000</pubDate>
-            <content:encoded><![CDATA[# What is changing? As of October 22, 2026, two response fields have been added to Order APIs to support LIVE Auction workflows. * `orders[].line_items[].room_id`: A string containing the LIVE session ID for the order line item. For line items not created from LIVE, this field returns an empty string. * `orders[].buyer_nickname`: A string containing the TikTok buyer nickname for identifying the buyer in LIVE workflows. The fields are included in these API specifications: | API | Version | Method...]]></content:encoded>
         </item>
     </channel>
 </rss>
