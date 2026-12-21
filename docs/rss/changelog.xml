@@ -5,7 +5,16 @@
         <link>https://partner.tiktokshop.com/docv2</link>
         <description>Official updates for TikTok Shop developer docs</description>
         <language>ja</language>
-        <lastBuildDate>Sun, 20 Dec 2026 04:29:53 +0000</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 04:55:55 +0000</lastBuildDate>
+        <item>
+            <title>Diagnose and Optimize Product: New Optional size_charts Request Field</title>
+            <link>https://partner.tiktokshop.com/docv2/page/y3gkce72</link>
+            <description><![CDATA[## Summary Diagnose and Optimize Product now supports multiple size charts for one product, such as separate top and pants charts for a clothing set. Pass their saved template IDs in the optional `size_charts` array. The update is live and backward compatible. Existing `size_chart` requests continue to work, with no migration or re-authorization required. The endpoint, API version, and response schema are unchanged. ## Impact | Item | Detail | | --- | --- | | Impacted endpoints | **Request:** Di...]]></description>
+            <category>Updated</category>
+            <guid isPermaLink="false">y3gkce72#f9deeb4d</guid>
+            <pubDate>Sun, 20 Dec 2026 13:35:23 +0000</pubDate>
+            <content:encoded><![CDATA[## Summary Diagnose and Optimize Product now supports multiple size charts for one product, such as separate top and pants charts for a clothing set. Pass their saved template IDs in the optional `size_charts` array. The update is live and backward compatible. Existing `size_chart` requests continue to work, with no migration or re-authorization required. The endpoint, API version, and response schema are unchanged. ## Impact | Item | Detail | | --- | --- | | Impacted endpoints | **Request:** Di...]]></content:encoded>
+        </item>
         <item>
             <title>TikTok Shop Affiliate APIs | New Capabilities and Use Cases</title>
             <link>https://partner.tiktokshop.com/docv2/page/7pahq98o</link>
@@ -266,15 +275,6 @@
             <guid isPermaLink="false">9s2dupvc#3fe38749</guid>
             <pubDate>Tue, 27 Oct 2026 07:52:40 +0000</pubDate>
             <content:encoded><![CDATA[**Test mobile checkout without using a personal credit card.** Eligible test buyers can select a platform-provided virtual credit card when ordering from a Full Account Development Shop. Payments made with the test card are simulated and do not move real funds. # What changes * **Test cards appear in checkout.** Use the payment methods provided for your eligible test shop, without entering a card number, CVV or expiry date. * **Create test orders from the TikTok app.** Complete the buyer checkou...]]></content:encoded>
-        </item>
-        <item>
-            <title>For ID L2L Market: Tokopedia &amp;amp; TikTok Shop Dual Listing</title>
-            <link>https://partner.tiktokshop.com/docv2/page/7fcazxi4</link>
-            <description><![CDATA[# What is changing? Starting **29 October 2026**, a new Dual Listing policy will take effect for the Indonesia market. Products listed on TikTok Shop will automatically become available on Tokopedia. **For ISVs**, the distribution channel selection for "TikTok Shop-only" will be deprecated in the API. * **Automatic Dual Listing**: Products currently available only on TikTok Shop will automatically become available for purchase on Tokopedia, subject to platform rules. * **Channel Consolidation**:...]]></description>
-            <category>Coming Soon</category>
-            <guid isPermaLink="false">7fcazxi4#5de9deee</guid>
-            <pubDate>Mon, 26 Oct 2026 08:20:47 +0000</pubDate>
-            <content:encoded><![CDATA[# What is changing? Starting **29 October 2026**, a new Dual Listing policy will take effect for the Indonesia market. Products listed on TikTok Shop will automatically become available on Tokopedia. **For ISVs**, the distribution channel selection for "TikTok Shop-only" will be deprecated in the API. * **Automatic Dual Listing**: Products currently available only on TikTok Shop will automatically become available for purchase on Tokopedia, subject to platform rules. * **Channel Consolidation**:...]]></content:encoded>
         </item>
     </channel>
 </rss>

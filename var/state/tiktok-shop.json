@@ -5,8 +5,8 @@
             "url": "https://partner.tiktokshop.com/api/v1/document/tree?workspace_id=3&aid=359713&locale=ja-JP",
             "etag": null,
             "lastModified": null,
-            "contentHash": "d42e6b8237b6f418b9e10204d8ac6eca127e4ffa3638ac6ff506bdb845c20704",
-            "lastSeenAt": "2026-12-20T04:29:53+00:00"
+            "contentHash": "6f9fe8ecb1b43e06520a42aa5a55c6df0479ec2dd67edf27e437549d32a6a364",
+            "lastSeenAt": "2026-12-21T04:55:55+00:00"
         }
     ],
     "items": [
@@ -2022,6 +2022,17 @@
             "link": "https://partner.tiktokshop.com/docv2/page/dib6rkov",
             "keywords": [
                 "New"
+            ]
+        },
+        {
+            "document_path": "y3gkce72",
+            "title": "Diagnose and Optimize Product: New Optional size_charts Request Field",
+            "description": "## Summary Diagnose and Optimize Product now supports multiple size charts for one product, such as separate top and pants charts for a clothing set. Pass their saved template IDs in the optional `size_charts` array. The update is live and backward compatible. Existing `size_chart` requests continue to work, with no migration or re-authorization required. The endpoint, API version, and response schema are unchanged. ## Impact | Item | Detail | | --- | --- | | Impacted endpoints | **Request:** Di...",
+            "contentHash": "f9deeb4d3ebda576640eca742a6f426623000894b09d773ae8443a09a67ffc66",
+            "pubDate": "2026-12-20T13:35:23+00:00",
+            "link": "https://partner.tiktokshop.com/docv2/page/y3gkce72",
+            "keywords": [
+                "Updated"
             ]
         }
     ]
