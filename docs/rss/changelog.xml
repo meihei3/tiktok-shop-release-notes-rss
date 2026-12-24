@@ -5,7 +5,16 @@
         <link>https://partner.tiktokshop.com/docv2</link>
         <description>Official updates for TikTok Shop developer docs</description>
         <language>ja</language>
-        <lastBuildDate>Wed, 23 Dec 2026 05:34:33 +0000</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 05:39:14 +0000</lastBuildDate>
+        <item>
+            <title>For All Markets: Introducing Customer PII Masking and Field-Level Access</title>
+            <link>https://partner.tiktokshop.com/docv2/page/a1v315xs</link>
+            <description><![CDATA[**Effective date:** December 23, 2026 **Applies to:** All markets (local-to-local and cross-border shops) · Apps integrating with Order and Fulfillment APIs # Overview Starting **December 23, 2026**, TikTok Shop Open Platform has enabled field-level **Customer PII** masking and access control for Order and Fulfillment APIs across all markets. This update applies to apps that call the Get Order Detail, Get Order List, and Get Package Detail endpoints for both local-to-local (L2L) and cross-border...]]></description>
+            <category>New</category>
+            <guid isPermaLink="false">a1v315xs#018825c9</guid>
+            <pubDate>Wed, 23 Dec 2026 10:06:13 +0000</pubDate>
+            <content:encoded><![CDATA[**Effective date:** December 23, 2026 **Applies to:** All markets (local-to-local and cross-border shops) · Apps integrating with Order and Fulfillment APIs # Overview Starting **December 23, 2026**, TikTok Shop Open Platform has enabled field-level **Customer PII** masking and access control for Order and Fulfillment APIs across all markets. This update applies to apps that call the Get Order Detail, Get Order List, and Get Package Detail endpoints for both local-to-local (L2L) and cross-border...]]></content:encoded>
+        </item>
         <item>
             <title>Diagnose and Optimize Product: New Optional size_charts Request Field</title>
             <link>https://partner.tiktokshop.com/docv2/page/y3gkce72</link>
@@ -56,7 +65,7 @@
             <link>https://partner.tiktokshop.com/docv2/page/1z9muml4</link>
             <description><![CDATA[**Effective date:** December 14, 2026 # Overview Starting **December 14, 2026**, TikTok Shop will launch the **Shipping Evidence APIs** (API version `v202612`) for the US market. These new APIs allow authorized third-party apps (such as packing, warehouse management, OMS, and ERP systems) and seller-built apps to upload packing photos and videos, link shipping evidence to eligible orders and packages, replace submitted evidence, and retrieve automated quality validation results. This release is ...]]></description>
             <category>New</category>
-            <guid isPermaLink="false">1z9muml4#58e728e6</guid>
+            <guid isPermaLink="false">1z9muml4#abf4183c</guid>
             <pubDate>Tue, 15 Dec 2026 06:43:15 +0000</pubDate>
             <content:encoded><![CDATA[**Effective date:** December 14, 2026 # Overview Starting **December 14, 2026**, TikTok Shop will launch the **Shipping Evidence APIs** (API version `v202612`) for the US market. These new APIs allow authorized third-party apps (such as packing, warehouse management, OMS, and ERP systems) and seller-built apps to upload packing photos and videos, link shipping evidence to eligible orders and packages, replace submitted evidence, and retrieve automated quality validation results. This release is ...]]></content:encoded>
         </item>
@@ -266,15 +275,6 @@
             <guid isPermaLink="false">fb9qtudp#39db5c9f</guid>
             <pubDate>Mon, 02 Nov 2026 10:00:58 +0000</pubDate>
             <content:encoded><![CDATA[TikTok Shop Open Platform introduces **11 new Analytics APIs** for Off Site performance and ACC (Audience Conversion Classification). Developers can bring Data Compass insights into their own dashboards and BI tools to evaluate attributed off-site sales alongside TikTok Shop performance and understand brand audiences and their purchasing preferences. # Off Site Analytics: Connect On-site and Off-site Performance Four new APIs help developers build combined sales reports and assess content and pr...]]></content:encoded>
-        </item>
-        <item>
-            <title>Development Shops: Virtual credit cards for mobile test orders</title>
-            <link>https://partner.tiktokshop.com/docv2/page/9s2dupvc</link>
-            <description><![CDATA[**Test mobile checkout without using a personal credit card.** Eligible test buyers can select a platform-provided virtual credit card when ordering from a Full Account Development Shop. Payments made with the test card are simulated and do not move real funds. # What changes * **Test cards appear in checkout.** Use the payment methods provided for your eligible test shop, without entering a card number, CVV or expiry date. * **Create test orders from the TikTok app.** Complete the buyer checkou...]]></description>
-            <category>New</category>
-            <guid isPermaLink="false">9s2dupvc#3fe38749</guid>
-            <pubDate>Tue, 27 Oct 2026 07:52:40 +0000</pubDate>
-            <content:encoded><![CDATA[**Test mobile checkout without using a personal credit card.** Eligible test buyers can select a platform-provided virtual credit card when ordering from a Full Account Development Shop. Payments made with the test card are simulated and do not move real funds. # What changes * **Test cards appear in checkout.** Use the payment methods provided for your eligible test shop, without entering a card number, CVV or expiry date. * **Create test orders from the TikTok app.** Complete the buyer checkou...]]></content:encoded>
         </item>
     </channel>
 </rss>
