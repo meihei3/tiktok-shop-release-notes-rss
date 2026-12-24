@@ -5,8 +5,8 @@
             "url": "https://partner.tiktokshop.com/api/v1/document/tree?workspace_id=3&aid=359713&locale=ja-JP",
             "etag": null,
             "lastModified": null,
-            "contentHash": "886245ff7af4fc31f721a1c4931cfc7507033bb1042b1acfbdf5d407f98ae635",
-            "lastSeenAt": "2026-12-23T05:34:33+00:00"
+            "contentHash": "69dfc8de251e7aaeb601b2f463c902be11d312b4befc48c655caf864f5c337da",
+            "lastSeenAt": "2026-12-24T05:39:14+00:00"
         }
     ],
     "items": [
@@ -1984,7 +1984,7 @@
             "document_path": "1z9muml4",
             "title": "For US Market: Introducing Shipping Evidence APIs",
             "description": "**Effective date:** December 14, 2026 # Overview Starting **December 14, 2026**, TikTok Shop will launch the **Shipping Evidence APIs** (API version `v202612`) for the US market. These new APIs allow authorized third-party apps (such as packing, warehouse management, OMS, and ERP systems) and seller-built apps to upload packing photos and videos, link shipping evidence to eligible orders and packages, replace submitted evidence, and retrieve automated quality validation results. This release is ...",
-            "contentHash": "58e728e6da2f2a37f8a78bf429f64342d620343aa33cffe0e388ca5086512299",
+            "contentHash": "abf4183c940c58de827ee91981338d7ba12d8bba6899c7c17243a5abfc5c5f70",
             "pubDate": "2026-12-15T06:43:15+00:00",
             "link": "https://partner.tiktokshop.com/docv2/page/1z9muml4",
             "keywords": [
@@ -2033,6 +2033,17 @@
             "link": "https://partner.tiktokshop.com/docv2/page/y3gkce72",
             "keywords": [
                 "Updated"
+            ]
+        },
+        {
+            "document_path": "a1v315xs",
+            "title": "For All Markets: Introducing Customer PII Masking and Field-Level Access",
+            "description": "**Effective date:** December 23, 2026 **Applies to:** All markets (local-to-local and cross-border shops) · Apps integrating with Order and Fulfillment APIs # Overview Starting **December 23, 2026**, TikTok Shop Open Platform has enabled field-level **Customer PII** masking and access control for Order and Fulfillment APIs across all markets. This update applies to apps that call the Get Order Detail, Get Order List, and Get Package Detail endpoints for both local-to-local (L2L) and cross-border...",
+            "contentHash": "018825c9c0a858e47d086586975f1b097983d4f48c7f0c1fc965b46987b6fa80",
+            "pubDate": "2026-12-23T10:06:13+00:00",
+            "link": "https://partner.tiktokshop.com/docv2/page/a1v315xs",
+            "keywords": [
+                "New"
             ]
         }
     ]
