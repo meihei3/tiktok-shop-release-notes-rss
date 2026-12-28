@@ -5,7 +5,16 @@
         <link>https://partner.tiktokshop.com/docv2</link>
         <description>Official updates for TikTok Shop developer docs</description>
         <language>ja</language>
-        <lastBuildDate>Sun, 27 Dec 2026 05:09:40 +0000</lastBuildDate>
+        <lastBuildDate>Mon, 28 Dec 2026 05:41:56 +0000</lastBuildDate>
+        <item>
+            <title>Update shipping for orders affected by UniUni pickup suspension</title>
+            <link>https://partner.tiktokshop.com/docv2/page/grcrmr0c</link>
+            <description><![CDATA[UniUni has announced that it is suspending acceptance of all new U.S. shipments until further notice. Our records indicate that you have orders with UniUni tracking numbers for packages that are either awaiting pickup or already in transit. Please take action as soon as possible to avoid further delivery delays. Please complete the following steps for impacted orders: 1. Arrange an alternative carrier solution as soon as possible. 2. Ship the order using the new carrier. 3. Manually update the t...]]></description>
+            <category></category>
+            <guid isPermaLink="false">grcrmr0c#cbf6ae4b</guid>
+            <pubDate>Mon, 28 Dec 2026 03:44:26 +0000</pubDate>
+            <content:encoded><![CDATA[UniUni has announced that it is suspending acceptance of all new U.S. shipments until further notice. Our records indicate that you have orders with UniUni tracking numbers for packages that are either awaiting pickup or already in transit. Please take action as soon as possible to avoid further delivery delays. Please complete the following steps for impacted orders: 1. Arrange an alternative carrier solution as soon as possible. 2. Ship the order using the new carrier. 3. Manually update the t...]]></content:encoded>
+        </item>
         <item>
             <title>TikTok Shop Affiliate sharing link APIs: one_link field deprecation</title>
             <link>https://partner.tiktokshop.com/docv2/page/vl95my1u</link>
@@ -267,15 +276,6 @@
             <guid isPermaLink="false">x0e9lq64#c29bcbfc</guid>
             <pubDate>Wed, 04 Nov 2026 02:41:13 +0000</pubDate>
             <content:encoded><![CDATA[# Overview TikTok Shop is introducing order tags in **Get Order Detail** to help your app identify Surprise Set and Team Break purchases. Surprise Set orders use the existing `order_type` value `AUCTION`, with the new **Surprise Set order tag** identifying the purchase format. **Affected API:** Get Order Detail To distinguish these purchases in your app, add order-tag handling to your labels, filters, routing rules, and reports. # What is changing The new order-tag field supports two tags: **Sur...]]></content:encoded>
-        </item>
-        <item>
-            <title>2026 October TikTok Shop API Updates Summary</title>
-            <link>https://partner.tiktokshop.com/docv2/page/pcr7j9rd</link>
-            <description><![CDATA[## Summary Below is a summary of TikTok Shop Open API updates for **October 2026**. Three of these updates are **Breaking Changes**: buyer personal information is now masked by App Category (in effect since **October 12**), the TikTok Shop-only channel is no longer available in Indonesia (effective **October 29**), and Analytics introduces query window limits and retires several endpoints (**November 6** and **December 28**). Several Action Required changes are already in effect, including the r...]]></description>
-            <category>Action Required</category>
-            <guid isPermaLink="false">pcr7j9rd#e98e952c</guid>
-            <pubDate>Tue, 03 Nov 2026 06:15:22 +0000</pubDate>
-            <content:encoded><![CDATA[## Summary Below is a summary of TikTok Shop Open API updates for **October 2026**. Three of these updates are **Breaking Changes**: buyer personal information is now masked by App Category (in effect since **October 12**), the TikTok Shop-only channel is no longer available in Indonesia (effective **October 29**), and Analytics introduces query window limits and retires several endpoints (**November 6** and **December 28**). Several Action Required changes are already in effect, including the r...]]></content:encoded>
         </item>
     </channel>
 </rss>
