@@ -5,7 +5,25 @@
         <link>https://partner.tiktokshop.com/docv2</link>
         <description>Official updates for TikTok Shop developer docs</description>
         <language>ja</language>
-        <lastBuildDate>Mon, 28 Dec 2026 05:41:56 +0000</lastBuildDate>
+        <lastBuildDate>Tue, 29 Dec 2026 06:41:24 +0000</lastBuildDate>
+        <item>
+            <title>Recommend Category — explains why a listing has no suggested category</title>
+            <link>https://partner.tiktokshop.com/docv2/page/p6y9rrp9</link>
+            <description><![CDATA[# Summary When Recommend Category returns no usable leaf category, read data.none_category_rec_reasons to find out why. The December 3 update changes how the API returns these reasons. Use the four values below to decide what to tell the seller and when to retry. | Reason | What it means | What to show the seller | | --- | --- | --- | | NON_MAIN_CATEGORY | The suggested category is outside the shop’s main categories. | Ask the seller to check whether the product fits a category the shop can sell...]]></description>
+            <category></category>
+            <guid isPermaLink="false">p6y9rrp9#ab6388c1</guid>
+            <pubDate>Mon, 28 Dec 2026 13:00:53 +0000</pubDate>
+            <content:encoded><![CDATA[# Summary When Recommend Category returns no usable leaf category, read data.none_category_rec_reasons to find out why. The December 3 update changes how the API returns these reasons. Use the four values below to decide what to tell the seller and when to retry. | Reason | What it means | What to show the seller | | --- | --- | --- | | NON_MAIN_CATEGORY | The suggested category is outside the shop’s main categories. | Ask the seller to check whether the product fits a category the shop can sell...]]></content:encoded>
+        </item>
+        <item>
+            <title>Get Category Attributes adds cascade_type for conditional attribute requirements</title>
+            <link>https://partner.tiktokshop.com/docv2/page/ckd8oku4</link>
+            <description><![CDATA[## Summary Get Category Attributes now returns an optional `cascade_type` field. Previously, a matching condition could make an optional field look mandatory. Use `cascade_type` to avoid blocking sellers who leave that field blank. This update describes existing listing rules. It adds no new requirements for creating or editing products. ## Impact | Item | Detail | | --- | --- | | Impacted endpoints | Response of Get Category Attributes, `GET /product/202309/categories/{category_id}/attributes`....]]></description>
+            <category></category>
+            <guid isPermaLink="false">ckd8oku4#b9a9c779</guid>
+            <pubDate>Mon, 28 Dec 2026 12:58:34 +0000</pubDate>
+            <content:encoded><![CDATA[## Summary Get Category Attributes now returns an optional `cascade_type` field. Previously, a matching condition could make an optional field look mandatory. Use `cascade_type` to avoid blocking sellers who leave that field blank. This update describes existing listing rules. It adds no new requirements for creating or editing products. ## Impact | Item | Detail | | --- | --- | | Impacted endpoints | Response of Get Category Attributes, `GET /product/202309/categories/{category_id}/attributes`....]]></content:encoded>
+        </item>
         <item>
             <title>Update shipping for orders affected by UniUni pickup suspension</title>
             <link>https://partner.tiktokshop.com/docv2/page/grcrmr0c</link>
@@ -258,24 +276,6 @@
             <guid isPermaLink="false">93a8kgxo#fe05b64d</guid>
             <pubDate>Mon, 09 Nov 2026 07:27:29 +0000</pubDate>
             <content:encoded><![CDATA[# Introduction Bulky item split shipment means dividing a single bulky item into multiple physical parcels for separate shipment because of its size or weight, while retaining one SKU and one order line for transaction and inventory purposes. Typical examples include beds (with the headboard, frame, and slats packed separately), sofas, and large home appliances. **Use Cases** * **Bulky furniture and home improvement products:** A single SKU consists of multiple components, and a single box would...]]></content:encoded>
-        </item>
-        <item>
-            <title>For US Markets: Change the Shipping Warehouse Before Purchasing a Label</title>
-            <link>https://partner.tiktokshop.com/docv2/page/elfjjara</link>
-            <description><![CDATA[# Overview You can now specify a shipping warehouse when purchasing a label for eligible US local-to-local orders. This lets your app align the label’s ship-from address with the seller’s actual shipping location. This update applies to ERP, WMS, and other fulfillment apps supporting eligible TikTok Shipping and TikTok Shipping(upgraded), include CBT. Integrate the new field if your sellers need to ship from a different warehouse after an order is placed. The field is optional; adopting it does ...]]></description>
-            <category></category>
-            <guid isPermaLink="false">elfjjara#35a9bbe6</guid>
-            <pubDate>Mon, 09 Nov 2026 07:11:57 +0000</pubDate>
-            <content:encoded><![CDATA[# Overview You can now specify a shipping warehouse when purchasing a label for eligible US local-to-local orders. This lets your app align the label’s ship-from address with the seller’s actual shipping location. This update applies to ERP, WMS, and other fulfillment apps supporting eligible TikTok Shipping and TikTok Shipping(upgraded), include CBT. Integrate the new field if your sellers need to ship from a different warehouse after an order is placed. The field is optional; adopting it does ...]]></content:encoded>
-        </item>
-        <item>
-            <title>For Global Markets: Surprise Set and Team Break Order Tags</title>
-            <link>https://partner.tiktokshop.com/docv2/page/x0e9lq64</link>
-            <description><![CDATA[# Overview TikTok Shop is introducing order tags in **Get Order Detail** to help your app identify Surprise Set and Team Break purchases. Surprise Set orders use the existing `order_type` value `AUCTION`, with the new **Surprise Set order tag** identifying the purchase format. **Affected API:** Get Order Detail To distinguish these purchases in your app, add order-tag handling to your labels, filters, routing rules, and reports. # What is changing The new order-tag field supports two tags: **Sur...]]></description>
-            <category></category>
-            <guid isPermaLink="false">x0e9lq64#c29bcbfc</guid>
-            <pubDate>Wed, 04 Nov 2026 02:41:13 +0000</pubDate>
-            <content:encoded><![CDATA[# Overview TikTok Shop is introducing order tags in **Get Order Detail** to help your app identify Surprise Set and Team Break purchases. Surprise Set orders use the existing `order_type` value `AUCTION`, with the new **Surprise Set order tag** identifying the purchase format. **Affected API:** Get Order Detail To distinguish these purchases in your app, add order-tag handling to your labels, filters, routing rules, and reports. # What is changing The new order-tag field supports two tags: **Sur...]]></content:encoded>
         </item>
     </channel>
 </rss>
